@@ -1,4 +1,6 @@
-The [opcode table page] has some filters usable directly from the URL by setting some parameters, by postfix the original URL with a `?key=value` which are:
+The [opcode table page] has some filters usable directly from the URL by setting some parameters, by postfix the original URL with a `?key=value` pair. When combined an `&` is used as separator.
+
+Parameters are:
 - `q` (query) can be any alphabetic string
 - `v` (version) one of `1`, `2`, `aria`, `cakewalk` and `linuxsampler`
 - `c` (category)
