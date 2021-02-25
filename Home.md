@@ -19,7 +19,8 @@ The master repository is used to store the generated files that are built
 externally by Travis Continuous Integration service.
 [Travis-CI] was chosen instead GitHub Pages to enable the use of Jekyll custom
 plugins required for our purposes, following their [GitHub Pages Deployment]
-documentation.
+documentation. At the moment we are not using (yet?) any plugin so it might
+be possible to switch from Travis deployment to GitHub Pages at any time.
 
 [Git]:                     https://git-scm.com/
 [GitHub]:                  https://github.com/sfzformat/sfzformat.github.io
