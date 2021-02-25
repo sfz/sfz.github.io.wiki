@@ -3,11 +3,11 @@
 ## How to
 - [Add Multimedia Content](Site-Multimedia)
 - [Configuration](Site-Configuration)
+- [Language Translation](Site-Language-Translation-Files)
 - [Navigation Menus / Card Links](Site-Navigation)
 - [Opcode Files](Site-Opcode-File-Content)
 - [Opcodes / Headers Database](Site-Opcode-Database)
 - [Opcodes Table Page](Site-OpcodeTable)
-- [Language Translation](Site-Language-Translation-Files)
 
 ## SFZ players opcode support
 - [Bitwig](Player-Bitwig)
