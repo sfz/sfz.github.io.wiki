@@ -3,6 +3,7 @@
 ## How to
 - [Add Multimedia Content](Site-Multimedia)
 - [Navigation Menus / Card Links](Site-Navigation)
+- [Opcodes / Headers Database](Site-Opcode-Database)
 - [Opcodes Table Page](Site-OpcodeTable)
 
 ## SFZ players opcode support
