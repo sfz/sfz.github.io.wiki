@@ -1,10 +1,8 @@
 ## [Home](Home)
 
-## Website Maintenance
-- [Navigation Menus / Card Links](Navigation)
-
 ## How to
 - [Add Multimedia Content](Add-multimedia-content)
+- [Navigation Menus / Card Links](Navigation)
 - [Opcode Page](OpcodeTable)
 
 ## SFZ players opcode support
