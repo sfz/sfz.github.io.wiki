@@ -2,6 +2,7 @@
 
 ## How to
 - [Add Multimedia Content](Site-Multimedia)
+- [Configuration](Site-Configuration)
 - [Navigation Menus / Card Links](Site-Navigation)
 - [Opcodes / Headers Database](Site-Opcode-Database)
 - [Opcodes Table Page](Site-OpcodeTable)
