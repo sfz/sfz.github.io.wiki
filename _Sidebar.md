@@ -5,6 +5,7 @@
 - [Navigation Menus / Card Links](Site-Navigation)
 - [Opcodes / Headers Database](Site-Opcode-Database)
 - [Opcodes Table Page](Site-OpcodeTable)
+- [Language Translation](Site-Language-Translation-Files)
 
 ## SFZ players opcode support
 - [Bitwig](Player-Bitwig)
