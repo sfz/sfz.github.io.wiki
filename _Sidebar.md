@@ -1,13 +1,13 @@
 ## [Home](Home)
 
 ## How to
-- [Add Multimedia Content](Multimedia)
-- [Navigation Menus / Card Links](Navigation)
-- [Opcode Page](OpcodeTable)
+- [Add Multimedia Content](Site-Multimedia)
+- [Navigation Menus / Card Links](Site-Navigation)
+- [Opcodes Table Page](Site-OpcodeTable)
 
 ## SFZ players opcode support
-- [Bitwig](players/Bitwig)
-- [Equator2](players/Equator2)
+- [Bitwig](Player-Bitwig)
+- [Equator2](Player-Equator2)
 
 ## WIP
-[Jekyll setup on Windows](wip/Jekyll-setup-on-Windows)
+- [Jekyll setup on Windows](WIP-Jekyll-setup-on-Windows)
