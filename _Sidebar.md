@@ -12,6 +12,7 @@
 ## SFZ players opcode support
 - [Bitwig](Player-Bitwig)
 - [Equator2](Player-Equator2)
+- [HISE](Player-HISE)
 
 ## WIP
 - [Jekyll setup on Windows](WIP-Jekyll-setup-on-Windows)
