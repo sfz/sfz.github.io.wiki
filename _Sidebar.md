@@ -9,7 +9,7 @@
 - [Opcodes / Headers Database](Site-Opcode-Database)
 - [Opcodes Table Page](Site-OpcodeTable)
 
-## SFZ players opcode support
+## [SFZ players opcode support](Players)
 - [Bitwig](Player-Bitwig)
 - [Equator2](Player-Equator2)
 - [HISE](Player-HISE)
