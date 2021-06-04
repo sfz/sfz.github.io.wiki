@@ -8,6 +8,7 @@
 - [Opcode Files](Site-Opcode-File-Content)
 - [Opcodes / Headers Database](Site-Opcode-Database)
 - [Opcodes Table Page](Site-OpcodeTable)
+- [Rules](Site-Rules)
 
 ## [SFZ players opcode support](Players)
 - [Bitwig](Player-Bitwig)
