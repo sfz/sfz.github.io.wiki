@@ -14,6 +14,7 @@
 - [Bitwig](Player-Bitwig)
 - [Equator2](Player-Equator2)
 - [HISE](Player-HISE)
+- [TAL-Sampler](Player-TAL-Sampler)
 
 ## WIP
 - [Jekyll setup on Windows](WIP-Jekyll-setup-on-Windows)
