@@ -16,4 +16,4 @@ pan\
 groupName\
 key
 
-source: https://github.com/christophhart/HISE/blob/master/hi_sampler/sampler/SfzImporter.h#L47
+source: <https://github.com/christophhart/HISE/blob/master/hi_sampler/sampler/SfzImporter.h#L47>

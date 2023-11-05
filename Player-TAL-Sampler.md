@@ -14,4 +14,4 @@ loop_mode\
 offset\
 end
 
-source: https://github.com/sfzformat/sfzformat.github.io/issues/128
+source: <https://github.com/sfzformat/sfzformat.github.io/issues/128>

@@ -35,4 +35,4 @@ xfout_hikey\
 xfout_hivel\
 xfout_lovel
 
-source: https://github.com/sfzformat/sfzformat.github.io/pull/48
+source: <https://github.com/sfzformat/sfzformat.github.io/pull/48>
