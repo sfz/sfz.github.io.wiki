@@ -13,6 +13,7 @@
 ## [SFZ players opcode support](Players)
 - [Bitwig](Player-Bitwig)
 - [Equator2](Player-Equator2)
+- [Falcon 3.0.0](Player-Falcon-3.0.0)
 - [HISE](Player-HISE)
 - [TAL-Sampler](Player-TAL-Sampler)
 
